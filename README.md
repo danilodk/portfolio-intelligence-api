@@ -1,106 +1,106 @@
-# 📊 Portfolio Intelligence API
+# 📊 API Inteligência de Portfólio
 
-> **Intelligent Portfolio Management & Cybersecurity Analysis Platform**
-> 
-> Production-ready Full Stack REST API for real-time investment tracking, risk analysis, and security auditing of Brazilian financial markets (FIIs, stocks, CDI).
-
----
-
-## 🎯 Key Features
-
-✅ **Real-time Portfolio Tracking** - Live monitoring of FIIs, stocks, and fixed income investments
-✅ **Risk Analysis Engine** - Comprehensive portfolio assessment with risk metrics
-✅ **Security Auditing** - Cybersecurity vulnerability scanning and compliance checking
-✅ **Brazilian Market Focus** - CDI tracking, FII management, stock portfolio optimization
-✅ **RESTful API** - Production-ready endpoints with comprehensive documentation
-✅ **Database Optimization** - Efficient SQL queries for large-scale data handling
-✅ **Security Best Practices** - Input validation, XSS protection, secure authentication
+> **Plataforma de Gestão de Portfólio & Análise de Segurança**
+>
+> API REST Full Stack pronta para produção. Rastreamento em tempo real de investimentos, análise de risco e auditoria de segurança dos mercados financeiros brasileiros (FIIs, ações, CDI).
 
 ---
 
-## 🛠️ Tech Stack
+## 🎯 Principais Características
+
+✅ **Rastreamento de Portfólio em Tempo Real** - Monitoramento de FIIs, ações e investimentos de renda fixa
+✅ **Motor de Análise de Risco** - Avaliação completa de portfólio com métricas de risco
+✅ **Auditoria de Segurança** - Varredura de vulnerabilidades e verificação de conformidade
+✅ **Foco no Mercado Brasileiro** - Rastreamento de CDI, gestão de FII, otimização de ações
+✅ **API RESTful** - Endpoints prontos para produção com documentação completa
+✅ **Otimização de Banco de Dados** - Consultas SQL eficientes para grande volume de dados
+✅ **Boas Práticas de Segurança** - Validação de entrada, proteção contra XSS, autenticação segura
+
+---
+
+## 🛠️ Stack Tecnológico
 
 ### Backend
-- **Node.js** + **Express.js** - RESTful API framework
-- **Python** - Data analysis and security scanning
-- **SQLite / MySQL** - Persistent data storage
+- **Node.js** + **Express.js** - Framework para API RESTful
+- **Python** - Análise de dados e varredura de segurança
+- **SQLite / MySQL** - Armazenamento de dados persistente
 
-### Security & DevOps
-- **SSL/TLS** - Encrypted communications
-- **JWT Authentication** - Secure token-based auth
-- **CORS Protection** - Cross-origin request validation
-
----
-
-## 📈 API Endpoints
-
-### Portfolio Management
-```bash
-GET    /api/portfolio          # Get user portfolio
-POST   /api/portfolio          # Add investment
-PUT    /api/portfolio/:id      # Update investment
-DELETE /api/portfolio/:id      # Remove investment
-```
-
-### Market Data
-```bash
-GET /api/market/fii/:ticker    # FII information
-GET /api/market/stock/:symbol  # Stock data
-GET /api/market/cdi            # CDI rates
-```
-
-### Security Analysis
-```bash
-POST /api/security/scan        # Portfolio security audit
-GET  /api/security/report      # Compliance report
-```
+### Segurança & Deploy
+- **SSL/TLS** - Comunicações criptografadas
+- **JWT** - Autenticação baseada em token
+- **CORS** - Validação de requisições entre origens
 
 ---
 
-## 🚀 Quick Start
+## 📈 Endpoints da API
 
-### Prerequisites
+### Gestão de Portfólio
+```bash
+GET    /api/portfolio          # Obter portfólio do usuário
+POST   /api/portfolio          # Adicionar investimento
+PUT    /api/portfolio/:id      # Atualizar investimento
+DELETE /api/portfolio/:id      # Remover investimento
+```
+
+### Dados de Mercado
+```bash
+GET /api/market/fii/:ticker    # Informações sobre FII
+GET /api/market/stock/:symbol  # Dados de ação
+GET /api/market/cdi            # Taxas de CDI
+```
+
+### Análise de Segurança
+```bash
+POST /api/security/scan        # Auditoria de segurança do portfólio
+GET  /api/security/report      # Relatório de conformidade
+```
+
+---
+
+## 🚀 Início Rápido
+
+### Pré-requisitos
 - Node.js 14+
 - Python 3.8+
 - MySQL/SQLite3
 
-### Installation
+### Instalação
 ```bash
-# Clone repository
+# Clonar repositório
 git clone https://github.com/danilodk/portfolio-intelligence-api.git
 cd portfolio-intelligence-api
 
-# Install dependencies
+# Instalar dependências
 npm install
 
-# Configure environment
+# Configurar variáveis de ambiente
 cp .env.example .env
-# Edit .env with your database credentials
+# Editar .env com suas credenciais do banco de dados
 
-# Run database migrations
+# Executar migrações do banco de dados
 npm run migrate
 
-# Start server
+# Iniciar o servidor
 npm start
 ```
 
-### Environment Variables
+### Variáveis de Ambiente
 ```env
 DATABASE_URL=mysql://user:password@localhost:3306/portfolio_db
-JWT_SECRET=your_super_secret_key_here
+JWT_SECRET=sua_chave_secreta_super_segura
 NODE_ENV=production
 PORT=3000
 ```
 
 ---
 
-## 💡 Usage Examples
+## 💡 Exemplos de Uso
 
-### Add Stock to Portfolio
+### Adicionar Ação ao Portfólio
 ```javascript
 POST /api/portfolio
 Content-Type: application/json
-Authorization: Bearer YOUR_TOKEN
+Authorization: Bearer SEU_TOKEN
 
 {
   "type": "stock",
@@ -111,15 +111,15 @@ Authorization: Bearer YOUR_TOKEN
 }
 ```
 
-### Get Portfolio Risk Assessment
+### Obter Análise de Risco do Portfólio
 ```javascript
 GET /api/portfolio/risk-assessment
-Authorization: Bearer YOUR_TOKEN
+Authorization: Bearer SEU_TOKEN
 
-Response:
+Resposta:
 {
   "total_value": 15234.50,
-  "risk_level": "medium",
+  "risk_level": "médio",
   "diversification_score": 7.5/10,
   "recommendations": [...]
 }
@@ -127,18 +127,18 @@ Response:
 
 ---
 
-## 🔒 Security
+## 🔒 Segurança
 
-- ✅ Input validation on all endpoints
-- ✅ SQL injection prevention via parameterized queries
-- ✅ XSS protection with HTML escaping
-- ✅ CSRF tokens for state-changing operations
-- ✅ Rate limiting to prevent abuse
-- ✅ Regular security audits
+- ✅ Validação de entrada em todos os endpoints
+- ✅ Prevenção de injeção SQL com consultas parametrizadas
+- ✅ Proteção contra XSS com escape de HTML
+- ✅ Tokens CSRF para operações que modificam dados
+- ✅ Limite de taxa para prevenir abuso
+- ✅ Auditorias de segurança regulares
 
 ---
 
-## 📊 Database Schema
+## 📊 Estrutura do Banco de Dados
 
 ```sql
 CREATE TABLE portfolios (
@@ -163,56 +163,57 @@ CREATE TABLE investments (
 
 ---
 
-## 🧪 Testing
+## 🧪 Testes
 
 ```bash
-# Run unit tests
+# Executar testes unitários
 npm test
 
-# Run integration tests
+# Executar testes de integração
 npm run test:integration
 
-# Generate coverage report
+# Gerar relatório de cobertura
 npm run test:coverage
 ```
 
 ---
 
-## 📈 Performance Optimization
+## 📈 Otimização de Performance
 
-- Database query caching with Redis
-- API response compression (gzip)
-- Pagination for large datasets
-- Connection pooling for database efficiency
-- Async/await for non-blocking operations
-
----
-
-## 🤝 Contributing
-
-Contributions welcome! Please:
-
-1. Fork the repository
-2. Create feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit changes (`git commit -m 'Add AmazingFeature'`)
-4. Push to branch (`git push origin feature/AmazingFeature`)
-5. Open Pull Request
+- Cache de consultas no banco de dados com Redis
+- Compressão de respostas da API (gzip)
+- Paginação para conjuntos grandes de dados
+- Pool de conexões para eficiência do banco de dados
+- Operações assíncronas para não bloquear requisições
 
 ---
 
-## 📝 License
+## 🤝 Contribuindo
 
-MIT License - feel free to use in your projects
+Contribuições são bem-vindas! Por favor:
+
+1. Faça fork do repositório
+2. Crie uma branch para sua feature (`git checkout -b feature/MinhaFeature`)
+3. Confirme suas mudanças (`git commit -m 'Adiciona MinhaFeature'`)
+4. Envie para a branch (`git push origin feature/MinhaFeature`)
+5. Abra um Pull Request
 
 ---
 
-## 👨‍💻 Author
+## 📝 Licença
 
-**Danilo Araujo** | Full Stack Developer
+Licença MIT - sinta-se livre para usar em seus projetos
+
+---
+
+## 👨‍💻 Autor
+
+**Danilo Araujo** | Desenvolvedor Full Stack
 - 🔗 [LinkedIn](https://www.linkedin.com/in/danilo-ara%C3%BAjo-3592501b8/)
 - 🐙 [GitHub](https://github.com/danilodk)
 - 📧 damdanilo2020@icloud.com
+- 📱 (11) 99682-2641
 
 ---
 
-**⭐ If you found this project helpful, please consider giving it a star!**
+**⭐ Se achou este projeto útil, considere dar uma estrela!**
